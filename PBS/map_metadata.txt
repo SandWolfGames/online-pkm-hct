@@ -1,0 +1,39 @@
+﻿# Consulta la documentación en la wiki para aprender cómo editar este archivo.
+#-------------------------------
+[001]   # Intro
+#-------------------------------
+[002]   # Pueblo Paleta
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,12
+LocationSign = Pt town
+BattleBack = field
+#-------------------------------
+[003]   # Ruta 1
+ShowArea = true
+HealingSpot = 2,8,8
+MapPosition = 0,13,12
+#-------------------------------
+[004]   # Ciudad Verde
+ShowArea = true
+MapPosition = 0,13,12
+#-------------------------------
+[005]   # Laboratorio del profesor Oak
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,11
+BattleBack = field
+#-------------------------------
+[006]   # Centro pokémon
+MapPosition = 0,13,11
+#-------------------------------
+[007]   # Poke market
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,10
+MapSize = 2,11
+#-------------------------------
+[008]   # Casa 1 verde
+MapPosition = 0,13,12
+#-------------------------------
+

@@ -1,0 +1,76 @@
+﻿#-------------------------------
+[002] # Pueblo Paleta
+Water,10
+    100,TENTACOOL,5,40
+OldRod
+    100,MAGIKARP,5,10
+GoodRod
+    60,HORSEA,5,15
+    60,KRABBY,5,15
+    20,MAGIKARP,5,15
+SuperRod
+    40,SHELLDER,15,25
+    40,STARYU,15,25
+    40,HORSEA,15,25
+    40,KRABBY,15,25
+    15,GYARADOS,15,25
+    4,SEADRA,25,35
+    4,KINGLER,25,35
+    1,PSYDUCK,25,35
+    1,SLOWPOKE,25,35
+#-------------------------------
+[003] # Ruta 1 Kanto
+Land,21
+    50,PIDGEY,2,5
+    50,RATTATA,2,4
+#-------------------------------
+[021] # Ruta 2 Kanto
+Land,21
+    45,PIDGEY,2,5
+    45,RATTATA,2,5
+    5,CATERPIE,4,5
+    5,WEEDLE,4,5
+
+#-------------------------------
+[004] # Ciudad Verde
+Water,10
+    100,PSYDUCK,20,40
+    100,SLOWPOKE,20,40
+OldRod
+    100,MAGIKARP,5,5
+GoodRod
+    60,POLIWAG,5,15
+    20,GOLDEEN,5,15
+    20,MAGIKARP,5,15
+SuperRod
+    40,POLIWAG,15,25
+    40,POLIWHIRL,20,30
+    15,GYARADOS,15,25
+    5,PSYDUCK,15,35
+    5,SLOWPOKE,15,35
+#-------------------------------
+[025] # Cueva Diglett
+Cave,10
+    95,DIGLETT,15,22
+    5,DUGTRIO,29,31
+#-------------------------------
+[030] # Bosque Verde
+Land,21
+    40,CATERPIE,3,5
+    40,WEEDLE,3,5
+    10,KAKUNA,4,6
+    10,METAPOD,4,6
+    5,METAPOD,5,5
+    5,KAKUNA,5,5
+    5,PIKACHU,3,5
+#-------------------------------
+[029] # Ruta 3 Kanto
+Land,21
+    35,SPEAROW,6,8
+    30,PIDGEY,6,7
+    14,NIDORANmA,6,7
+    14,NIDORANfE,6,7
+    10,JIGGLYPUFF,3,7
+    10,MANKEY,7,7
+    1,NIDORANfE,6,6
+    1,NIDORANmA,6,6

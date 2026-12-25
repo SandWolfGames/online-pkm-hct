@@ -1,0 +1,18 @@
+﻿#-------------------------------
+[LEADER_Giovanni,Giovanni]
+LoseText = ¡Ja! ¡Qué combate más intenso! Has ganado con justicia. Toma la Medalla Tierra.
+Pokemon = SANDSHREW,12
+Pokemon = DIGLETT,12
+Pokemon = NIDORINA,12
+Pokemon = NIDORINO,12
+Pokemon = KANGASKHAN,12
+Pokemon = RHYHORN,14
+#-------------------------------
+[LEADER_Brock,Brock]
+LoseText = ¡Te di por sentado! Como prueba de tu victoria, ¡aquí tienes la Medalla Roca!
+Pokemon = GEODUDE,12
+Pokemon = RHYHORN,12
+Pokemon = VULPIX,13
+Pokemon = ZUBAT,13
+Pokemon = KABUTO,14
+Pokemon = ONIX,14
